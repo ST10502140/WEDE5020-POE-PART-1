@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - SM Poultry</title>
+    <style>
+        :root {
+            --primary: #2e6f40;
+            --secondary: #e6a100;
+            --dark: #222222;
+            --light: #f4f7f4;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--secondary);
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 500;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--secondary);
+        }
+
+        .page-banner {
+            background-color: var(--primary);
+            color: var(--white);
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .content-box {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .content-box h2 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background-color: var(--primary);
+            color: var(--white);
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">SM Poultry</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="education.html">Farming Guides</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="page-banner">
+        <h1>About SM Poultry</h1>
+        <p>Building trust and delivering high-quality poultry since 2025</p>
+    </div>
+
+    <div class="container">
+        <div class="content-box">
+            <h2>Our Story</h2>
+            <p>SM Poultry is a small-scale poultry farming business founded in 2025 by Siyasanga Mananga with a vision to provide high-quality, fresh, and affordable poultry products to our local community.</p>
+            <br>
+            <p>What started as a small local venture has grown into a structured farming operation managing the full production cycle. We nurture day-old chicks, produce point-of-lay hens, and deliver table-ready Cornish and Broiler chickens.</p>
+        </div>
+
+        <div class="content-box">
+            <h2>Our Mission & Values</h2>
+            <p><strong>Quality & Health:</strong> We maintain strict biosecurity and hygiene standards to ensure healthy stock and clean farm-fresh produce.</p>
+            <br>
+            <p><strong>Affordability:</strong> We keep our pricing competitive so smallholders, local households, and food vendors get high-value stock without overpaying.</p>
+            <br>
+            <p><strong>Reliability:</strong> We aim to build long-term relationships with our clients through dependable supply and honest service.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SM Poultry. Founded by Siyasanga Mananga. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
